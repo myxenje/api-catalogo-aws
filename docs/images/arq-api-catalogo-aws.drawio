@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="uQnpkgN2DmFHga8pxklv">
-    <mxGraphModel dx="1664" dy="1324" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1300" pageHeight="1000" math="0" shadow="0">
+    <mxGraphModel dx="1937" dy="1475" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1300" pageHeight="1000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -115,7 +115,7 @@
         <mxCell id="KkjWUepoyqh9cBN6DUvG-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;strokeWidth=2;fontStyle=1" value="" vertex="1">
           <mxGeometry height="348" width="322.5" x="1179.25" y="224" as="geometry" />
         </mxCell>
-        <mxCell id="KkjWUepoyqh9cBN6DUvG-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#232F3E;strokeWidth=2;fillColor=#324559;fontColor=#FFFFFF;" value="&lt;b&gt;GitHub Actions&lt;/b&gt;&lt;br&gt;Workflow: OrderFlow CI/CD&lt;br&gt;(.github/workflows/deploy.yml)" vertex="1">
+        <mxCell id="KkjWUepoyqh9cBN6DUvG-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#232F3E;strokeWidth=2;fillColor=#324559;fontColor=#FFFFFF;" value="&lt;b&gt;AWS CodePipeline&lt;/b&gt;&lt;br&gt;Stg Source = GitHub dispara a cada push&lt;br&gt;&lt;div&gt;Stg Build = CodePipeline Builda e push da img&lt;/div&gt;&lt;div&gt;Stg Deploy = ECS update&amp;nbsp;&lt;/div&gt;" vertex="1">
           <mxGeometry height="121" width="262" x="1210" y="272" as="geometry" />
         </mxCell>
         <mxCell id="KkjWUepoyqh9cBN6DUvG-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#DD344C;fillColor=none;dashed=1;dashPattern=8 8;strokeWidth=2;align=left;" value="" vertex="1">
